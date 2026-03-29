@@ -1,5 +1,0 @@
-mapreduce: 2
-is: 1
-powerful: 1
-hello: 3
-world: 2
